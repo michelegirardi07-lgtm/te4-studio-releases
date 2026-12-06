@@ -1,0 +1,26 @@
+TE4 Studio
+Copyright (c) 2026 Michele Girardi. All rights reserved.
+
+TE4 Studio is proprietary software. It is not open source.
+
+1. Use. You may install and use TE4 Studio only with a Discord account that its author has given access to. The access is
+   personal: it may not be shared, sold or passed on.
+
+2. No redistribution. You may not copy, share, upload, sell, rent or otherwise give TE4 Studio or its installer to anyone,
+   in whole or in part, without the author's written permission.
+
+3. No modification. You may not change, decompile, disassemble or reverse engineer TE4 Studio, or work around its account
+   check, except where the law allows it regardless of this licence (for example to replace the third-party libraries
+   listed in notices.txt, which their licences allow).
+
+4. Third-party software. TE4 Studio includes software by others under their own licences (see notices.txt). Those licences
+   apply to those parts and are not limited by this licence.
+
+5. Access can end. The author may withdraw access to TE4 Studio at any time. This licence ends automatically if you break
+   it; you must then delete every copy.
+
+6. No warranty. TE4 Studio is provided "as is", without warranty of any kind. The author is not liable for any damage
+   arising from its use, as far as the law allows.
+
+TE4 Studio is not made by or affiliated with Mana Games. Tennis Elbow 4 is a game by Mana Games.
+Contact: xkt-tour.com

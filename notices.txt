@@ -1,0 +1,23 @@
+TE4 Studio - third-party notices
+
+TE4 Studio records full Tennis Elbow 4 matches from demos (with the Director Mode mod), cuts highlights and vertical videos,
+and can send matches to a tour website. It is not made by or affiliated with Mana Games.
+TE4 Studio itself is proprietary (see LICENSE.txt). It includes the following software by others, each under its own licence:
+
+- FFmpeg (ffmpeg.exe, ffprobe.exe): a gyan.dev "essentials" build, version 2026-07-13-git-9c2aabaa34, licensed under the
+  GNU General Public License version 3. The licence text is in the "ffmpeg" folder of the installation. Source code of this
+  exact version: https://github.com/FFmpeg/FFmpeg/tree/9c2aabaa34 (FFmpeg: https://ffmpeg.org; the build's configuration:
+  https://www.gyan.dev/ffmpeg/builds/). TE4 Studio runs FFmpeg as a separate program.
+- Qt for Python (PySide6, Shiboken6) and Qt, licensed under the GNU Lesser General Public License version 3
+  (https://www.qt.io/qt-for-python, source: https://code.qt.io). Its libraries are separate files in the installation folder
+  and can be replaced with compatible versions.
+- DM Sans and Outfit fonts, licensed under the SIL Open Font License 1.1 (the licence texts are in te4studio/assets/fonts).
+- cryptography (Apache License 2.0 or BSD licence), OpenCV (Apache License 2.0), NumPy and SciPy (BSD licences),
+  Pillow (MIT-CMU / HPND licence), Requests (Apache License 2.0), certifi (Mozilla Public License 2.0), charset-normalizer,
+  pydantic and jiter (MIT License), httpx2 and httpcore2 (BSD licence), the Anthropic Python SDK (MIT License).
+- RIFE / rife-ncnn-vulkan (MIT License), downloaded only when you choose to smooth the stutters
+  (https://github.com/nihui/rife-ncnn-vulkan).
+- Python (Python Software Foundation License).
+
+Mods (Director Mode, XKT, ATP WTA Patch and others) are not part of TE4 Studio: they are downloaded through mod.io under
+their authors' terms.
